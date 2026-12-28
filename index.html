@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Teacher Drop: weekly class plans for yoga and Pilates teachers</title>
+<meta name="description" content="Weekly class plans for yoga and Pilates teachers: four tested classes, word-for-word cues, the why behind every choice and a Spotify playlist for each style, every Sunday.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="The Teacher Drop">
+<meta property="og:description" content="Weekly class plans for yoga and Pilates teachers: four tested classes, word-for-word cues, the why behind every choice and a Spotify playlist for each style, every Sunday.">
+<meta property="og:image" content="https://theteacherdrop.com/assets/og.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+.td{--cream:#FFF4EA;--raised:#FBE3D3;--sand:#F3CDB8;--ink:#2B2A3A;--muted:#6B5A55;--coral:#F2785C;--deep:#B4452C;--navy:#3D4573;--hair:#EAD3C4;background:var(--cream);color:var(--ink);font-family:"DM Sans",system-ui,sans-serif;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow:clip}
+.td *{box-sizing:border-box}
+.td img{display:block;max-width:100%}
+.td .wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.td h2{font-family:Poppins,system-ui,sans-serif;font-weight:600;font-size:clamp(34px,5.4vw,64px);line-height:1.02;letter-spacing:-.035em;margin:0 0 24px}
+.td h3{font-family:Poppins,system-ui,sans-serif;font-weight:600;font-size:22px;line-height:1.2;letter-spacing:-.015em;margin:0 0 8px}
+.td .kicker{font-family:Poppins,sans-serif;font-weight:500;font-size:16px;color:var(--deep);margin:0 0 14px}
+.td section{padding:96px 0}
+.td .btn{display:inline-flex;align-items:center;justify-content:center;background:var(--ink);color:var(--cream);font-family:Poppins,sans-serif;font-weight:600;font-size:16px;padding:16px 30px;border-radius:999px;text-decoration:none;border:1.5px solid var(--ink);transition:transform .2s,background .2s,color .2s}
+.td .btn:hover{transform:translateY(-2px)}
+.td .btn.light{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.td .btn.ghost{background:transparent;color:var(--cream);border-color:rgba(255,244,234,.7)}
+.td .btn.ghost:hover{background:rgba(255,244,234,.12)}
+.td a:focus-visible,.td button:focus-visible,.td [tabindex]:focus-visible,.td summary:focus-visible{outline:2px solid var(--coral);outline-offset:3px}
+
+/* hero card */
+.td .hero{padding:20px 0 0}
+.td .hcard{position:relative;border-radius:36px;overflow:hidden;min-height:min(88vh,780px);display:flex;align-items:flex-end;background:var(--ink)}
+.td .hcard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 38%;transform:scale(1.06);animation:tdzoom 2.4s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes tdzoom{to{transform:scale(1)}}
+.td .hcard:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(43,42,58,.62) 0%,rgba(43,42,58,.25) 55%,rgba(43,42,58,0) 75%),linear-gradient(180deg,rgba(43,42,58,0) 25%,rgba(43,42,58,.5) 60%,rgba(43,42,58,.88) 100%)}
+@media(max-width:700px){.td .hcard:after{background:linear-gradient(180deg,rgba(43,42,58,.15) 0%,rgba(43,42,58,.6) 40%,rgba(43,42,58,.9) 100%)}.td .hbtns .btn{width:100%}}
+.td .hcopy{position:relative;z-index:1;padding:clamp(28px,5vw,64px);max-width:880px;color:var(--cream)}
+.td .hquote{font-family:Poppins,sans-serif;font-weight:500;font-size:clamp(32px,5.2vw,68px);line-height:1.02;letter-spacing:-.035em;margin:0 0 20px}
+.td .hby{font-size:16px;opacity:.85;margin:0 0 22px}
+.td .hlede{font-size:clamp(17px,1.6vw,20px);max-width:560px;margin:0 0 28px;opacity:.95}
+.td .hbtns{display:flex;flex-wrap:wrap;gap:12px}
+
+/* ticker */
+.td .ticker{overflow:hidden;border-bottom:1px solid var(--hair);padding:22px 0;margin-top:20px}
+.td .track{display:flex;width:max-content;animation:tdmarq 38s linear infinite}
+.td .track span{display:inline-flex;align-items:center;gap:22px;padding-right:22px;font-family:Poppins,sans-serif;font-weight:500;font-size:17px;white-space:nowrap}
+.td .track svg{width:12px;height:16px;flex:none}
+@keyframes tdmarq{to{transform:translateX(-50%)}}
+
+/* statement */
+.td .statement{padding:140px 0 120px}
+.td .stmt{font-family:Poppins,sans-serif;font-weight:600;font-size:clamp(34px,5.6vw,72px);line-height:1.06;letter-spacing:-.04em;text-align:center;max-width:1040px;margin:0 auto}
+.td .stmt .w{color:rgba(43,42,58,.16);transition:color .35s}
+.td .stmt .w.on{color:var(--ink)}
+
+/* what's inside (bento) */
+.td .inside{padding-top:0}
+.td .bento{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:900px){.td .bento{grid-template-columns:repeat(6,1fr)}.td .b1{grid-column:span 4}.td .b2{grid-column:span 2}.td .b3{grid-column:span 2}.td .b4{grid-column:span 4}.td .b5{grid-column:span 6}}
+.td .tile{border-radius:28px;padding:32px;background:#fff;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;min-height:280px}
+.td .tile p{margin:0;color:var(--muted);font-size:17px;max-width:46ch}
+.td .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.td .chip{font-family:Poppins,sans-serif;font-weight:500;font-size:15px;padding:10px 18px;border-radius:999px;background:var(--cream);border:1px solid var(--hair)}
+.td .chip small{font-family:"DM Sans";font-weight:400;color:var(--muted);margin-left:6px}
+.td .b2{background:var(--raised)}
+.td .bubble{margin-top:24px;background:#fff;border-radius:20px 20px 20px 6px;padding:16px 18px;font-size:16px;line-height:1.45;box-shadow:0 18px 30px -22px rgba(43,42,58,.5)}
+.td .bubble b{font-family:Poppins,sans-serif;font-weight:600}
+.td .b3{background:var(--navy);color:var(--cream)}
+.td .b3 p{color:rgba(255,244,234,.78)}
+.td .b3 .big{color:var(--cream);font-family:Poppins,sans-serif;font-weight:600;font-size:34px;line-height:1.05;letter-spacing:-.03em;margin-top:24px}
+.td .arc{display:flex;align-items:flex-end;gap:5px;height:150px;margin-top:28px}
+.td .arc i{flex:1;background:var(--coral);border-radius:6px 6px 2px 2px;height:0;transition:height .9s cubic-bezier(.2,.7,.2,1)}
+.td .arc i.low{background:var(--sand)}
+.td .arc-key{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin-top:10px}
+.td .b5{min-height:0;flex-direction:row;flex-wrap:wrap;align-items:center;gap:24px;background:var(--ink);color:var(--cream)}
+.td .b5 p{color:rgba(255,244,234,.75)}
+.td .search{flex:1;min-width:260px;display:flex;align-items:center;gap:12px;background:rgba(255,244,234,.08);border:1px solid rgba(255,244,234,.18);border-radius:999px;padding:14px 22px;font-size:16px;color:rgba(255,244,234,.9)}
+.td .search .cur{width:2px;height:20px;background:var(--coral);animation:tdblink 1s steps(1) infinite}
+@keyframes tdblink{50%{opacity:0}}
+
+/* samples (dark) */
+.td .samples{background:var(--ink);color:var(--cream);border-radius:40px;margin:0 12px}
+.td .samples .kicker{color:var(--coral)}
+.td .samples-head{display:grid;gap:12px;margin-bottom:28px}
+@media(min-width:900px){.td .samples-head{grid-template-columns:1fr auto;align-items:end}}
+.td .samples-head h2{margin:0}
+.td .tabs{display:flex;flex-wrap:wrap;gap:8px}
+.td .tabs button{font-family:Poppins,sans-serif;font-weight:500;font-size:15px;border:1px solid rgba(255,244,234,.3);background:transparent;color:var(--cream);padding:11px 20px;border-radius:999px;cursor:pointer;transition:background .2s,color .2s}
+.td .tabs button[aria-selected="true"]{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.td .plan{background:var(--cream);color:var(--ink);border-radius:28px;overflow:hidden}
+.td .plan-head{background:var(--coral);color:var(--ink);padding:22px 28px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:baseline}
+.td .plan-head b{font-family:Poppins,sans-serif;font-weight:600;font-size:20px;letter-spacing:-.01em}
+.td .plan-head span{font-size:15px}
+.td .row{display:grid;grid-template-columns:1fr auto;gap:4px 16px;padding:18px 28px;border-bottom:1px solid var(--hair);cursor:pointer;transition:background .2s}
+.td .row:last-child{border-bottom:0}
+.td .row:hover{background:#fff}
+.td .row strong{font-family:Poppins,sans-serif;font-weight:600;font-size:17px}
+.td .row .t{color:var(--muted);font-size:15px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.td .row .f{grid-column:1/-1;color:var(--muted);font-size:15px}
+.td .row .why{grid-column:1/-1;max-height:0;overflow:hidden;opacity:0;transition:max-height .4s,opacity .4s;font-size:15px}
+.td .row.open .why{max-height:420px;opacity:1}
+.td .row .why i{display:block;margin-top:10px;padding:14px 18px;background:var(--raised);border-radius:14px;font-style:normal}
+.td .panel[hidden]{display:none}
+.td .fade{animation:tdfade .4s ease both}
+@keyframes tdfade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.td .more{margin-top:20px;border:1px solid rgba(255,244,234,.2);border-radius:24px;padding:26px 28px;display:grid;gap:16px}
+@media(min-width:900px){.td .more{grid-template-columns:.8fr 1.2fr}}
+.td .more-title{font-family:Poppins,sans-serif;font-weight:600;font-size:22px;letter-spacing:-.015em;margin:0}
+.td .more ul{margin:0;padding-left:20px;color:rgba(255,244,234,.82);font-size:16px}
+.td .more li{margin:5px 0}
+
+/* who */
+.td .who-grid{display:grid;gap:16px}
+@media(min-width:900px){.td .who-grid{grid-template-columns:1fr 1fr}}
+.td .pcard{position:relative;border-radius:32px;overflow:hidden;min-height:560px;background:var(--sand)}
+.td .pcard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.td .pcard:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(43,42,58,0) 45%,rgba(43,42,58,.78))}
+.td .pcard h2{position:absolute;z-index:1;left:32px;right:32px;bottom:28px;color:var(--cream);margin:0;font-size:clamp(32px,4vw,52px)}
+.td .who{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.td .who li{background:#fff;border-radius:24px;padding:26px 28px;font-size:17px;color:var(--muted)}
+.td .who li b{display:block;font-family:Poppins,sans-serif;font-weight:600;font-size:20px;letter-spacing:-.015em;color:var(--ink);margin-bottom:4px}
+
+/* founder */
+.td .founder-grid{display:grid;gap:40px;align-items:center}
+@media(min-width:900px){.td .founder-grid{grid-template-columns:1.1fr .9fr;gap:72px}}
+.td .letter p{margin:0 0 18px;max-width:62ch}
+.td .sig{font-family:Poppins,sans-serif;font-weight:500;font-style:italic;font-size:26px}
+.td .portrait{border-radius:32px;overflow:hidden;aspect-ratio:4/5;position:relative}
+.td .portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.td .portrait span{position:absolute;left:16px;bottom:16px;background:var(--cream);font-family:Poppins,sans-serif;font-weight:500;font-size:14px;padding:9px 16px;border-radius:999px}
+
+/* offer */
+.td .offer{background:var(--coral);border-radius:40px;padding:clamp(40px,6vw,80px) clamp(24px,5vw,72px);display:grid;gap:32px;position:relative;overflow:hidden}
+@media(min-width:900px){.td .offer{grid-template-columns:1.2fr .8fr;align-items:center}}
+.td .offer h2{font-size:clamp(44px,7vw,96px);margin:0 0 16px}
+.td .offer p{margin:0;max-width:52ch}
+.td .offer .kicker{color:var(--ink)}
+.td .spots{background:var(--cream);border-radius:28px;padding:32px;text-align:center;position:relative}
+.td .spots .big{font-family:Poppins,sans-serif;font-weight:600;font-size:88px;line-height:1;letter-spacing:-.05em}
+.td .spots .small{font-size:15px;color:var(--muted);margin:8px 0 22px}
+.td .fine{font-size:14px;margin-top:14px!important;color:var(--muted)}
+.td .drops{position:absolute;inset:0;pointer-events:none}
+.td .offer>div:not(.drops){position:relative}
+.td .drops span{position:absolute;width:22px;height:30px;background:rgba(255,244,234,.5);clip-path:path("M11 0C15 6 22 12 22 18a11 11 0 0 1-22 0C0 12 7 6 11 0Z");animation:tdfall 8s linear infinite}
+@keyframes tdfall{from{transform:translateY(-60px);opacity:0}15%{opacity:1}to{transform:translateY(560px);opacity:0}}
+
+/* faq */
+.td .faq-grid{display:grid;gap:24px}
+@media(min-width:900px){.td .faq-grid{grid-template-columns:.8fr 1.2fr;gap:72px}}
+.td details{border-top:1px solid var(--hair);padding:22px 0}
+.td details:last-of-type{border-bottom:1px solid var(--hair)}
+.td summary{font-family:Poppins,sans-serif;font-weight:600;font-size:19px;letter-spacing:-.01em;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.td summary::-webkit-details-marker{display:none}
+.td summary:after{content:"+";color:var(--deep);font-size:26px;line-height:1;transition:transform .3s}
+.td details[open] summary:after{transform:rotate(45deg)}
+.td details p{margin:12px 0 0;color:var(--muted)}
+
+/* close */
+.td .close{text-align:center;padding:120px 0 160px}
+.td .close h2{font-size:clamp(44px,8vw,112px);max-width:1000px;margin:0 auto 36px}
+
+/* sticky pill */
+.td .pill{position:sticky;bottom:18px;z-index:5;display:flex;justify-content:flex-end;padding:0 18px;margin-top:-80px;height:62px;pointer-events:none}
+.td .pill a{opacity:0;transform:translateY(16px);transition:opacity .35s,transform .35s;pointer-events:none;display:inline-flex;align-items:center;gap:12px;background:var(--ink);color:var(--cream);text-decoration:none;font-family:Poppins,sans-serif;font-weight:500;font-size:15px;padding:10px 10px 10px 20px;border-radius:999px;box-shadow:0 20px 40px -18px rgba(43,42,58,.7)}
+.td .pill.show a{opacity:1;transform:none;pointer-events:auto}
+@media(max-width:600px){.td .pill a .pt{display:none}.td .pill a{padding:6px}}
+.td .pill a b{background:var(--coral);color:var(--ink);font-weight:600;padding:9px 16px;border-radius:999px}
+
+@media (prefers-reduced-motion: reduce){.td .track,.td .drops span,.td .search .cur{animation:none}.td .drops{display:none}.td .hcard img{animation:none;transform:none}.td .fade{animation:none}.td .stmt .w{color:var(--ink)}.td .arc i{transition:none}}
+</style>
+<style>
+html,body{margin:0;background:#FFF4EA}
+.tdh{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1200px;margin:0 auto;padding:18px 20px 0}
+.tdh-logo img{display:block;height:28px;width:auto}
+.tdh-btn{font-family:Poppins,sans-serif;font-weight:600;font-size:15px;color:#FFF4EA;background:#2B2A3A;text-decoration:none;padding:11px 20px;border-radius:999px}
+.tdh-btn:focus-visible,.tdf a:focus-visible{outline:2px solid #F2785C;outline-offset:3px}
+@media(max-width:480px){.tdh-logo img{height:22px}.tdh-btn{font-size:14px;padding:9px 16px}}
+.tdf{max-width:1200px;margin:0 auto;padding:28px 20px 40px;border-top:1px solid #EAD3C4;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-family:"DM Sans",sans-serif;font-size:15px;color:#6B5A55}
+.tdf p{margin:0}.tdf a{color:#2B2A3A}
+</style>
+</head>
+<body>
+<header class="tdh"><a class="tdh-logo" href="./" aria-label="The Teacher Drop home"><img src="assets/logo.svg" alt="The Teacher Drop" width="220" height="32"></a><a class="tdh-btn" href="https://theteacherdrop.beehiiv.com/subscribe">Join the waitlist</a></header>
+<div class="td">
+
+<section class="hero"><div class="wrap">
+<div class="hcard">
+<img src="assets/layna-sunset.jpg" alt="Layna smiling at sunset on the coast">
+<div class="hcopy">
+<p class="hquote">"There's no better feeling than when a class truly hits, and your students get lost in themselves."</p>
+<p class="hby">Layna, founder of The Teacher Drop, 20 years teaching</p>
+<p class="hlede">The Teacher Drop gives you the plan behind that feeling: four tested classes, word-for-word cues and the reasoning behind every choice, in your inbox every Sunday.</p>
+<div class="hbtns"><a class="btn light" href="https://theteacherdrop.beehiiv.com/subscribe">Join the waitlist</a><a class="btn ghost" href="#td-samples">See a sample class</a></div>
+</div>
+</div>
+</div></section>
+
+<div class="ticker" aria-label="Highlights"><div class="track"><span>Four classes every Sunday<svg viewBox="0 0 22 30" aria-hidden="true"><path d="M11 0C15 6 22 12 22 18a11 11 0 0 1-22 0C0 12 7 6 11 0Z" fill="#F2785C"/></svg></span><span>Word-for-word cues<svg viewBox="0 0 22 30" aria-hidden="true"><path d="M11 0C15 6 22 12 22 18a11 11 0 0 1-22 0C0 12 7 6 11 0Z" fill="#F2785C"/></svg></span><span>A Spotify playlist for each style<svg viewBox="0 0 22 30" aria-hidden="true"><path d="M11 0C15 6 22 12 22 18a11 11 0 0 1-22 0C0 12 7 6 11 0Z" fill="#F2785C"/></svg></span><span>Rated 9.8/10 by students across 800 reviews<svg viewBox="0 0 22 30" aria-hidden="true"><path d="M11 0C15 6 22 12 22 18a11 11 0 0 1-22 0C0 12 7 6 11 0Z" fill="#F2785C"/></svg></span><span>20 years of teaching<svg viewBox="0 0 22 30" aria-hidden="true"><path d="M11 0C15 6 22 12 22 18a11 11 0 0 1-22 0C0 12 7 6 11 0Z" fill="#F2785C"/></svg></span><span>Founding price, $15 a month for life<svg viewBox="0 0 22 30" aria-hidden="true"><path d="M11 0C15 6 22 12 22 18a11 11 0 0 1-22 0C0 12 7 6 11 0Z" fill="#F2785C"/></svg></span><span>Four classes every Sunday<svg viewBox="0 0 22 30" aria-hidden="true"><path d="M11 0C15 6 22 12 22 18a11 11 0 0 1-22 0C0 12 7 6 11 0Z" fill="#F2785C"/></svg></span><span>Word-for-word cues<svg viewBox="0 0 22 30" aria-hidden="true"><path d="M11 0C15 6 22 12 22 18a11 11 0 0 1-22 0C0 12 7 6 11 0Z" fill="#F2785C"/></svg></span><span>A Spotify playlist for each style<svg viewBox="0 0 22 30" aria-hidden="true"><path d="M11 0C15 6 22 12 22 18a11 11 0 0 1-22 0C0 12 7 6 11 0Z" fill="#F2785C"/></svg></span><span>Rated 9.8/10 by students across 800 reviews<svg viewBox="0 0 22 30" aria-hidden="true"><path d="M11 0C15 6 22 12 22 18a11 11 0 0 1-22 0C0 12 7 6 11 0Z" fill="#F2785C"/></svg></span><span>20 years of teaching<svg viewBox="0 0 22 30" aria-hidden="true"><path d="M11 0C15 6 22 12 22 18a11 11 0 0 1-22 0C0 12 7 6 11 0Z" fill="#F2785C"/></svg></span><span>Founding price, $15 a month for life<svg viewBox="0 0 22 30" aria-hidden="true"><path d="M11 0C15 6 22 12 22 18a11 11 0 0 1-22 0C0 12 7 6 11 0Z" fill="#F2785C"/></svg></span></div></div>
+
+<section class="statement"><div class="wrap"><p class="stmt" id="td-stmt">A class that truly hits takes hours to plan. We hand you the plan, the words and the reasons behind them, so your Sunday stays yours.</p></div></section>
+
+<section class="inside"><div class="wrap">
+<p class="kicker">In every Sunday drop</p>
+<h2>Everything you need for the week ahead</h2>
+<div class="bento">
+<div class="tile b1"><div><h3>Four class plans</h3><p>One of each format, timed to fit your 45, 60 or 75 minutes.</p></div>
+<div class="chips"><span class="chip">Power Flow</span><span class="chip">Mat Pilates</span><span class="chip">Sculpt</span><span class="chip">Beginner</span></div></div>
+<div class="tile b2"><div><h3>Cue scripts</h3><p>Word for word, for the transitions and the peak.</p></div>
+<div class="bubble"><b>Half moon.</b> Exhale, drive your right heel down as if you were turning your foot clockwise.</div></div>
+<div class="tile b3"><div><h3>A theme of the week</h3><p>An opening and closing intention you can say out loud without feeling cheesy.</p></div><p class="big">Start where you are.</p></div>
+<div class="tile b4"><div><h3>A playlist brief</h3><p>The energy arc for every section, plus a ready-to-play Spotify playlist for each style.</p></div>
+<div><div class="arc" id="td-arc" aria-hidden="true"><i data-h="22" class="low"></i><i data-h="34" class="low"></i><i data-h="48"></i><i data-h="56"></i><i data-h="58"></i><i data-h="62"></i><i data-h="68"></i><i data-h="72"></i><i data-h="74"></i><i data-h="70"></i><i data-h="80"></i><i data-h="88"></i><i data-h="100"></i><i data-h="64"></i><i data-h="60"></i><i data-h="58"></i><i data-h="56"></i><i data-h="40" class="low"></i><i data-h="34" class="low"></i><i data-h="30" class="low"></i><i data-h="26" class="low"></i><i data-h="14" class="low"></i><i data-h="70"></i></div><div class="arc-key"><span>Arrival</span><span>Peak</span><span>Savasana</span></div></div></div>
+<div class="tile b5"><div style="max-width:420px"><h3>A growing library</h3><p>Every past drop stays searchable, so a sub request at 9pm takes two minutes, not two hours.</p></div>
+<div class="search" aria-hidden="true">60 min hip openers, beginner friendly<span class="cur"></span></div></div>
+</div>
+</div></section>
+
+<section class="samples" id="td-samples"><div class="wrap">
+<div class="samples-head"><div><p class="kicker">Try a sample</p><h2>Pick a format. Tap any section.</h2></div>
+<div class="tabs" role="tablist" aria-label="Sample classes">
+<button role="tab" aria-selected="true" aria-controls="p-power" id="t-power">Power Flow</button>
+<button role="tab" aria-selected="false" aria-controls="p-pilates" id="t-pilates" tabindex="-1">Mat Pilates</button>
+<button role="tab" aria-selected="false" aria-controls="p-sculpt" id="t-sculpt" tabindex="-1">Sculpt</button>
+<button role="tab" aria-selected="false" aria-controls="p-begin" id="t-begin" tabindex="-1">Beginner</button>
+</div></div>
+<div class="panel plan fade" role="tabpanel" id="p-power" aria-labelledby="t-power">
+<div class="plan-head"><b>Power Flow · 60 min · All levels</b><span>Theme: Start where you are</span></div>
+<div class="row" tabindex="0"><strong>Arrival</strong><span class="t">0:00–3:00</span><span class="f">A shape that sets up the week's focus (seated, child's pose or on the back)</span><span class="why"><i>"Notice how your body is feeling right here, right now. Focus your attention on your natural breath. Watch it come in and flow out." Why: the arrival pose changes with the sequence, so the body starts preparing for the peak from minute one.</i></span></div>
+<div class="row" tabindex="0"><strong>Breath</strong><span class="t">3:00–5:00</span><span class="f">Teach ujjayi breath, then pair it with a simple movement</span><span class="why"><i>"Breathe in and out through your nose. Narrow the back of your throat so your breath sounds like the ocean. Now inhale to lift your arms, exhale to lower them." Why: once breath and movement are linked here, students carry the rhythm into every flow.</i></span></div>
+<div class="row" tabindex="0"><strong>Sun A and B</strong><span class="t">5:00–17:00</span><span class="f">Usually three rounds of each</span><span class="why"><i>Why: Sun A and B are the warm-up. They build heat, wake up the spine and lock in the breath-to-movement rhythm before the standing work.</i></span></div>
+<div class="row" tabindex="0"><strong>Standing flow</strong><span class="t">17:00–32:00</span><span class="f">The standing series: 10 poses each side (usually 8 to 12). Crescent lunge · Warrior 2 · Reverse warrior · Extended side angle · Triangle · Five-pointed star · Pyramid · Warrior 3 · Standing split · Shiva squat</span><span class="why"><i>"Warrior 3. Inhale, shift your weight into your front foot. Let your chest and back leg move as one piece, like a seesaw. Find a point on the floor and stay there." Why: every pose builds a piece of half moon: open hips, a strong standing leg and balance.</i></span></div>
+<div class="row" tabindex="0"><strong>Peak</strong><span class="t">32:00–42:00</span><span class="f">A few peak poses, held long: half moon (with a block option), revolved half moon, sugarcane and more</span><span class="why"><i>Pivotal cue: "Half moon. Exhale, drive your right heel down as if you were turning your foot clockwise. Inhale, expand the energy up your leg, roll your top hip open, and radiate from the center of your heart out in all five directions." Why: warrior 3 already taught the hip to stay level, so half moon feels like a natural next step, and each peak pose after it builds on that same balance.</i></span></div>
+<div class="row" tabindex="0"><strong>Yin and cool down</strong><span class="t">42:00–52:00</span><span class="f">Hip and hamstring stretches that counterbalance the sequence: pigeon, half split, reclined figure 4, seated forward fold</span><span class="why"><i>Why: the standing series and half moon load the hips and the standing leg, so these stretches release exactly what worked and bring the heart rate down before stillness.</i></span></div>
+<div class="row" tabindex="0"><strong>Savasana</strong><span class="t">52:00–57:00</span><span class="f">Close with the theme of the day</span><span class="why"><i>"Notice what has shifted. What has changed in your body, your mind, your mood."</i></span></div>
+<div class="row" tabindex="0"><strong>Gratitude</strong><span class="t">57:00–60:00</span><span class="f">Seated meditation</span><span class="why"><i>"Bring to mind one thing from today you're grateful for, on the mat or off it." Why: ending seated and grateful sends students out the door calm instead of rushed.</i></span></div>
+</div>
+<div class="panel plan fade" role="tabpanel" id="p-pilates" aria-labelledby="t-pilates" hidden>
+<div class="plan-head"><b>Mat Pilates · 45 min · All levels</b><span>Theme: Length before strength</span></div>
+<div class="row" tabindex="0"><strong>Breath and imprint</strong><span class="t">0:00–5:00</span><span class="f">Lateral breathing, pelvic tilts and more</span><span class="why"><i>"Breathe into the sides and back of your ribs, like an umbrella opening." Why: lateral breathing keeps the abdominals engaged while the ribs move, which every exercise after this needs.</i></span></div>
+<div class="row" tabindex="0"><strong>Core series</strong><span class="t">5:00–12:00</span><span class="f">Hundred, roll up, single-leg stretch and more</span><span class="why"><i>"Hundred. Exhale, curl your head and shoulders up. Reach your fingertips long toward the front of the room. Pump your arms: inhale for five, exhale for five." Why: warms the deep abdominals before anything loads the spine.</i></span></div>
+<div class="row" tabindex="0"><strong>Spinal flow warm-up</strong><span class="t">12:00–17:00</span><span class="f">Cat-cow, spine curls, thread the needle and more</span><span class="why"><i>"Cat-cow. Inhale, drop your belly and lift your gaze. Exhale, round your spine and press the floor away." Why: moves the spine in every direction before the blocks load it.</i></span></div>
+<div class="row" tabindex="0"><strong>Block: kneeling arm series</strong><span class="t">17:00–24:00</span><span class="f">Kneeling biceps curls, side arm raises, overhead press and more</span><span class="why"><i>"Side arm raises. Exhale, lift your arms to shoulder height. Keep your ribs knitted in as your arms rise." Why: kneeling takes the legs out, so the core has to steady the upper body.</i></span></div>
+<div class="row" tabindex="0"><strong>Block: glute bridge series</strong><span class="t">24:00–31:00</span><span class="f">Bridge lifts, single-leg bridge, bridge marches and more</span><span class="why"><i>"Bridge. Exhale, press through your heels and peel your spine up one bone at a time." Why: strengthens the back of the body to balance all the core flexion.</i></span></div>
+<div class="row" tabindex="0"><strong>Block: side-lying series</strong><span class="t">31:00–38:00</span><span class="f">Leg lifts, clamshells, front and back kicks and more</span><span class="why"><i>"Side-lying leg lift. Inhale, reach your top leg long. Exhale, lift it without letting your waist sink." Why: works the outer hips and stability on a narrow base.</i></span></div>
+<div class="row" tabindex="0"><strong>Core finisher</strong><span class="t">38:00–45:00</span><span class="f">Criss-cross, double-leg stretch, teaser prep and more</span><span class="why"><i>"Criss-cross. Exhale, rotate your ribs toward your opposite knee. Reach long through the leg that extends. Length before strength." Why: every class closes on the core, so students leave feeling the signature Pilates work.</i></span></div>
+<div class="row" style="cursor:default"><span class="f" style="grid-column:1/-1"><em>Blocks rotate each week: kneeling arm, standing, glute bridge, oblique, quadruped and side-lying series. Not every class uses every block. Every class ends with a core finisher.</em></span></div>
+</div>
+<div class="panel plan fade" role="tabpanel" id="p-sculpt" aria-labelledby="t-sculpt" hidden>
+<div class="plan-head"><b>Sculpt · 60 min · All levels</b><span>Theme: Steady, not rushed</span></div>
+<div class="row" tabindex="0"><strong>Arrival</strong><span class="t">0:00–3:00</span><span class="f">A shape that sets up the week's focus (seated or on the back)</span><span class="why"><i>"Notice how your body is feeling right here, right now. Focus your attention on your natural breath. Watch it come in and flow out." Why: students land before the work starts, and the theme gets its first mention.</i></span></div>
+<div class="row" tabindex="0"><strong>Breath</strong><span class="t">3:00–5:00</span><span class="f">Teach ujjayi breath, then pair it with a simple movement</span><span class="why"><i>"Inhale, reach your arms up. Exhale, lower them slowly. Steady, not rushed." Why: the breath sets the tempo every weighted rep will follow.</i></span></div>
+<div class="row" tabindex="0"><strong>Core</strong><span class="t">5:00–10:00</span><span class="f">Leg lowers, bicycle crunches, forearm plank and more</span><span class="why"><i>"Forearm plank. Exhale, draw your belly in and press your heels back." Why: waking up the core early means it's ready to support the weighted standing work.</i></span></div>
+<div class="row" tabindex="0"><strong>Sun A</strong><span class="t">10:00–15:00</span><span class="f">Usually three rounds</span><span class="why"><i>Why: Sun A is the warm-up. It builds heat, wakes up the spine and links breath to movement.</i></span></div>
+<div class="row" tabindex="0"><strong>Sun B</strong><span class="t">15:00–20:00</span><span class="f">Usually three rounds, with chair and warrior 1</span><span class="why"><i>"Chair. Exhale, sit your hips back. Keep your weight in your heels." Why: Sun B adds leg strength before the weights come in.</i></span></div>
+<div class="row" tabindex="0"><strong>Standing weighted series</strong><span class="t">20:00–45:00</span><span class="f">Five parts: a full exercise (squat to overhead press) · weighted flow, right leg · a different full exercise (deadlift to row) · weighted flow, left leg · one more full exercise (sumo squat to biceps curl)</span><span class="why"><i>"Weighted flow, right leg. Inhale, step your right foot back to a lunge. Exhale, curl your weights. Steady, not rushed." Why: a full exercise between each side gives the legs a break, so both sides get the same quality of work.</i></span></div>
+<div class="row" tabindex="0"><strong>Cool down stretches</strong><span class="t">45:00–52:00</span><span class="f">Quad, hamstring, chest and shoulder stretches that counterbalance the weighted series and more</span><span class="why"><i>"Low lunge. Breathe deeply and let your hips sink. Nothing to push here." Why: releases exactly what the weights worked and brings the heart rate down.</i></span></div>
+<div class="row" tabindex="0"><strong>Savasana</strong><span class="t">52:00–57:00</span><span class="f">Close with the theme of the day</span><span class="why"><i>"Let your body be heavy. Notice how steady you feel when nothing is rushing you." Why: ending still lets the strength work settle in.</i></span></div>
+<div class="row" tabindex="0"><strong>Gratitude</strong><span class="t">57:00–60:00</span><span class="f">Seated meditation</span><span class="why"><i>"Bring to mind one thing from today you're grateful for, on the mat or off it." Why: ending seated and grateful sends students out the door calm instead of rushed.</i></span></div>
+</div>
+<div class="panel plan fade" role="tabpanel" id="p-begin" aria-labelledby="t-begin" hidden>
+<div class="plan-head"><b>Beginner Flow · 45 min · New students</b><span>Theme: Nothing to prove</span></div>
+<div class="row" tabindex="0"><strong>Welcome and breath</strong><span class="t">0:00–6:00</span><span class="f">Lying down, belly breathing and more</span><span class="why"><i>"There's no right way to look in this room. Just notice how it feels." Why: starting on the back lets new students settle in without worrying about how they look.</i></span></div>
+<div class="row" tabindex="0"><strong>Foundations</strong><span class="t">6:00–18:00</span><span class="f">Cat-cow, tabletop, downward dog and more</span><span class="why"><i>"Downward dog. Breathe deeply, lift your hips up and back. Bend your knees as much as you like." Why: teach each shape on its own before linking them.</i></span></div>
+<div class="row" tabindex="0"><strong>Standing shapes</strong><span class="t">18:00–32:00</span><span class="f">Mountain, warrior 2, triangle with a block and more</span><span class="why"><i>"Triangle. Feel both feet press into the mat, like you're trying to spread it apart. Press your hand down into the block to rebound your top arm, more energized, toward the ceiling." Why: the block brings the floor closer, so triangle is about the shape, not the reach.</i></span></div>
+<div class="row" tabindex="0"><strong>Balance</strong><span class="t">32:00–38:00</span><span class="f">Tree pose at the wall and more</span><span class="why"><i>"Tree. Place one hand on the wall. Inhale, press your foot into your leg and your leg back into your foot." Why: the wall makes balance fun instead of frustrating on day one.</i></span></div>
+<div class="row" tabindex="0"><strong>Rest</strong><span class="t">38:00–45:00</span><span class="f">Reclined twist, savasana and more</span><span class="why"><i>"Thank yourself for showing up and taking the time to pay attention to your body and how you feel. We get stronger every day." Why: ending with praise for showing up is what brings beginners back.</i></span></div>
+</div>
+
+<div class="more"><p class="more-title">This is a preview. Every full class includes much more.</p><ul><li>The exact poses and their order, with timing for each section</li><li>Top cues to use, word for word, and where to put the emphasis</li><li>How to weave the theme in at the open, the middle and the close</li><li>The why behind every section and transition</li><li>Options for every level, a focus to repeat all class, and a Spotify playlist</li></ul></div>
+</div></section>
+
+<section><div class="wrap who-grid">
+<div class="pcard"><img src="assets/layna-meditation.jpg" alt="Layna seated in meditation" style="object-position:50% 15%"><h2>Made for teachers who are always teaching</h2></div>
+<ul class="who">
+<li><b>You teach 4 to 15 classes a week</b>and want fresh material without giving up your Sundays.</li>
+<li><b>You just finished your 200-hour</b>and want sequences and cues you can trust while you find your voice.</li>
+<li><b>You teach more than one format</b>and want one place that covers vinyasa, Pilates and sculpt.</li>
+<li><b>You get sub requests</b>and want a class ready to go in minutes.</li>
+</ul>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap founder-grid">
+<div class="letter">
+<p class="kicker">From the founder</p>
+<h2>Hi, I'm Layna</h2>
+<p>I've been teaching for 20 years. In that time I've taught kickboxing, step aerobics (yes, way back), vinyasa, flow, power, 26 and 2, yin, restorative, yoga sculpt, and both classical and contemporary Pilates. I've spent thousands of hours in trainings, thousands more teaching teachers, and hundreds working one on one with teachers as they find their voice.</p>
+<p>So I know exactly how much work goes into a class that feels seamless, safe, engaging and well rounded. And I know the feeling when it all comes together: the room settles, nobody's watching the clock, and your students get completely lost in themselves.</p>
+<p>That moment doesn't happen by accident. It's a skill and a process, and it can be learned. Early on, I would have given anything for a play-by-play: what to teach, what to say, and why. Not just the words, but the meaning behind them.</p>
+<p>That's The Teacher Drop. Every Sunday, I hand you the class, the cues and the reasoning behind every choice. You bring your voice. I'll bring the plan.</p>
+<p class="sig">Layna</p>
+</div>
+<div class="portrait"><img src="assets/layna-portrait.jpg" alt="Portrait of Layna"><span>20 years teaching</span></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<div class="offer">
+<div class="drops" aria-hidden="true"><span style="left:8%;animation-delay:0s"></span><span style="left:46%;animation-delay:2.6s"></span><span style="left:88%;animation-delay:5.2s"></span></div>
+<div>
+<p class="kicker">Founding members</p>
+<h2>$15 a month, for life.</h2>
+<p>When membership opens on January 5, the first 100 teachers lock in $15 a month for as long as they stay. After that, it's $25 a month. Waitlist members hear first, 24 hours before anyone else.</p>
+</div>
+<div class="spots">
+<div class="big">100</div>
+<p class="small">founding spots, opening January 5</p>
+<a class="btn" href="https://theteacherdrop.beehiiv.com/subscribe">Save my spot</a>
+<p class="fine">Free to join. No charge until you choose to become a member.</p>
+</div>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap faq-grid">
+<div><p class="kicker">Questions</p><h2>Good to know</h2></div>
+<div>
+<details><summary>Who writes the classes?</summary><p>Every class is written and reviewed by Layna, a working teacher and teacher trainer, and test-taught before it goes out.</p></details>
+<details><summary>What formats do you cover?</summary><p>Vinyasa and power yoga, mat Pilates, sculpt, and beginner-friendly classes. Each drop includes one of each.</p></details>
+<details><summary>Can I change the classes?</summary><p>Please do. They're a starting point. Adapt them to your students, your room and your style.</p></details>
+<details><summary>Can I use the music?</summary><p>You get a playlist brief and a Spotify playlist to follow. Music licensing for public classes is handled by your studio, so check with them on what you can play.</p></details>
+<details><summary>Is this a teacher training or certification?</summary><p>No. It's weekly material for teachers who are already certified or finishing their training.</p></details>
+<details><summary>Can I cancel?</summary><p>Yes, anytime, in one click. Founding members who cancel lose the $15 rate.</p></details>
+</div>
+</div></section>
+
+<section class="close"><div class="wrap">
+<h2>Your next class is already planned.</h2>
+<a class="btn" href="https://theteacherdrop.beehiiv.com/subscribe">Join the waitlist</a>
+</div></section>
+
+<div class="pill"><a href="https://theteacherdrop.beehiiv.com/subscribe"><span class="pt">Founding price, $15 a month</span> <b>Join the waitlist</b></a></div>
+</div>
+<script>
+(function(){
+var root=document.currentScript.previousElementSibling;
+var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* tabs */
+var tabs=root.querySelectorAll('[role=tab]');
+function sel(t){tabs.forEach(function(b){var on=b===t;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;var p=root.querySelector('#'+b.getAttribute('aria-controls'));if(on){p.hidden=false;p.classList.remove('fade');void p.offsetWidth;p.classList.add('fade');}else{p.hidden=true;}});}
+tabs.forEach(function(b,i){b.addEventListener('click',function(){sel(b)});b.addEventListener('keydown',function(e){var n=null;if(e.key==='ArrowRight')n=tabs[(i+1)%tabs.length];if(e.key==='ArrowLeft')n=tabs[(i-1+tabs.length)%tabs.length];if(n){n.focus();sel(n);e.preventDefault();}})});
+root.querySelectorAll('.row[tabindex]').forEach(function(r){function t(){r.classList.toggle('open')}r.addEventListener('click',t);r.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){t();e.preventDefault();}})});
+var first=root.querySelector('#p-power .row:nth-child(6)');if(first)first.classList.add('open');
+/* statement words light up on scroll */
+var st=root.querySelector('#td-stmt');
+var words=st.textContent.trim().split(/\s+/);st.innerHTML=words.map(function(w){return '<span class="w">'+w+'</span>'}).join(' ');
+var ws=st.querySelectorAll('.w');
+function lite(){var r=st.getBoundingClientRect(),h=window.innerHeight||800;var p=(h*0.85-r.top)/(r.height+h*0.35);p=Math.max(0,Math.min(1,p));var n=Math.round(p*ws.length);ws.forEach(function(w,i){w.classList.toggle('on',i<n)});}
+if(rm){ws.forEach(function(w){w.classList.add('on')});}else{var tk=false;window.addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(function(){lite();tk=false;})}},{passive:true});lite();}
+/* playlist arc grows when seen */
+var arc=root.querySelector('#td-arc');var bars=arc.querySelectorAll('i');
+function grow(){bars.forEach(function(b){b.style.height=b.getAttribute('data-h')+'%'})}
+if(rm||!('IntersectionObserver' in window)){grow();}else{var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){grow();io.disconnect();}},{threshold:.3});io.observe(arc);setTimeout(grow,6000);}
+/* floating pill appears once the hero buttons scroll away */
+var pill=root.querySelector('.pill'),hb=root.querySelector('.hbtns');
+if('IntersectionObserver' in window){new IntersectionObserver(function(es){pill.classList.toggle('show',!es[0].isIntersecting&&es[0].boundingClientRect.top<0)}).observe(hb);}else{pill.classList.add('show');}
+})();
+</script>
+
+<footer class="tdf"><p>© 2026 The Teacher Drop</p><p><a href="https://www.instagram.com/theteacherdrop/">Instagram</a> · <a href="https://theteacherdrop.beehiiv.com/subscribe">Join the waitlist</a></p></footer>
+</body>
+</html>
